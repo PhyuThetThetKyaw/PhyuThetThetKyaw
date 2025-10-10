@@ -8,16 +8,19 @@
 
 ### 👋 Hello!
 
-I’m **Phyu Thet Thet Kyaw**, a **Software QA Engineer** passionate about building reliable software through thoughtful testing.  
-I work across **manual**, **automation**, and **API** testing to ensure smooth product releases.
+#### I’m **Phyu Thet Thet Kyaw**, a **Software QA Engineer** passionate about building reliable software through thoughtful testing. I work across **manual**, **automation**, and **API** testing to ensure smooth product releases.
 
 ---
 
 ### 🧠 Tech Stack
-- **Testing:** Playwright · Selenium · Appium · Postman · Grafana K6 · JMeter  
-- **Tools:** Azure DevOps · Jira · Zephyr Scale  
-- **Programming:** JavaScript · Python · SQL  
-- **Methodology:** Agile · Scrum
+
+<p>
+  <img src="https://img.shields.io/badge/Playwright-45ba4b?style=for-the-badge&logo=playwright&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Appium-6444A3?style=for-the-badge&logo=appium&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+</p>
+
 
 ---
 
@@ -38,7 +41,7 @@ I work across **manual**, **automation**, and **API** testing to ensure smooth p
 
 ### 🏅 Certifications
 - [Playwright Basics](https://www.lambdatest.com/certified/P101-L84OSL)  
-- Postman API Fundamentals (https://badgr.com/public/assertions/PcHeJ1CUQEq1i3PvWmPE0g)
+- [Postman API Fundamentals](https://badgr.com/public/assertions/PcHeJ1CUQEq1i3PvWmPE0g)
 
 ---
 
@@ -46,11 +49,6 @@ I work across **manual**, **automation**, and **API** testing to ensure smooth p
 - 🏆 Google Hardware Hackathon — Google Bangkok  
 - 🤝 Roadmap Presentation — City Holdings  
 - 🧠 AI & Deep Learning Workshop — Chulalongkorn University
-
----
-
-### 🌍 Languages
-English · Burmese
 
 ---
 
