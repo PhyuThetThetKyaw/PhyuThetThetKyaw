@@ -42,7 +42,10 @@
 ---
 
 ### 💼 Experience
-- **Software QA Engineer** @ *Evoke Hub* (2024–Present)  
+- **Software Quality Assurance Tester** @ *Draycir* (2026–Present)  
+  → Manual & Automated testing for ERP integrated system and payment platform.
+  
+- **Software QA Engineer** @ *Evoke Hub* (2024–2025)  
   → Automated regression suites, API testing, CI/CD integration.
 
 - **Junior QA** @ *City Holdings* (2023–2024)  
